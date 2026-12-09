@@ -1,5 +1,6 @@
 /* Import des polices de la charte Naturel */
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+/* Import des 3 polices exactes de la charte Figma */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito+Sans:wght@600;700&family=Nunito:wght@700;800&display=swap');
 
 /* ==========================================================================
    1. VARIABLES EXACTES DE TA CHARTE FIGMA « NATUREL »
@@ -25,8 +26,9 @@
   --bordure-separateur: #f5ede3;
 
   /* Typographie */
-  --font-titre: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  --font-corps: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-titre-principal: 'Nunito', system-ui, sans-serif;
+  --font-titre-secondaire: 'Nunito Sans', system-ui, sans-serif;
+  --font-corps: 'Inter', system-ui, -apple-system, sans-serif;
 
   /* Rayons & Formes organiques (Défi CSS) */
   --rayon-pilule: 999px;
@@ -94,26 +96,22 @@ a {
 /* ==========================================================================
    3. HIÉRARCHIE TYPOGRAPHIQUE & BADGES
    ========================================================================== */
-h1, h2, h3 {
-  font-family: var(--font-titre);
+h1 {
+  font-family: var(--font-titre-principal);
   color: var(--texte-principal);
+  font-size: clamp(1.9rem, 4.5vw, 2.75rem);
+  font-weight: 800;
   line-height: 1.18;
   margin-top: 0;
-}
-
-h1 {
-  font-size: clamp(1.9rem, 4.5vw, 2.75rem);
   margin-bottom: var(--espace-sm);
 }
 
-h2 {
-  font-size: clamp(1.5rem, 3vw, 2rem);
-  margin-bottom: var(--espace-sm);
-}
-
-h3 {
-  font-size: 1.25rem;
-  margin-bottom: var(--espace-xs);
+h2, h3 {
+  font-family: var(--font-titre-secondaire);
+  color: var(--texte-principal);
+  font-weight: 700;
+  line-height: 1.22;
+  margin-top: 0;
 }
 
 .chapo {
