@@ -1,10 +1,37 @@
-/* Import des polices de la charte Naturel */
-/* Import des 3 polices exactes de la charte Figma */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito+Sans:wght@600;700&family=Nunito:wght@700;800&display=swap');
+/* POLICES LOCALES (.woff2) */
+@font-face {
+  font-family: 'Nunito';
+  src: url('assets/fonts/nunito-bold.woff2') format('woff2');
+  font-weight: 700 800;
+  font-style: normal;
+  font-display: swap;
+}
 
-/* ==========================================================================
-   1. VARIABLES EXACTES DE TA CHARTE FIGMA « NATUREL »
-   ========================================================================== */
+@font-face {
+  font-family: 'Nunito Sans';
+  src: url('assets/fonts/nunito-sans-bold.woff2') format('woff2');
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('assets/fonts/inter-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('assets/fonts/inter-semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 1. VARIABLES EXACTES DE A CHARTE FIGMA « NATUREL » */
 :root {
   /* Surfaces */
   --surface-principale: #f4f1e8;
@@ -44,9 +71,7 @@
   --container-max: 1120px;
 }
 
-/* ==========================================================================
-   2. RESET & BASE ACCESSIBLE
-   ========================================================================== */
+/* 2. RESET & BASE ACCESSIBLE */
 *,
 *::before,
 *::after {
@@ -93,9 +118,7 @@ a {
   padding-inline: 1.25rem;
 }
 
-/* ==========================================================================
-   3. HIÉRARCHIE TYPOGRAPHIQUE & BADGES
-   ========================================================================== */
+/* 3. HIÉRARCHIE TYPOGRAPHIQUE & BADGES */
 h1 {
   font-family: var(--font-titre-principal);
   color: var(--texte-principal);
@@ -134,9 +157,7 @@ h2, h3 {
   margin-bottom: var(--espace-sm);
 }
 
-/* ==========================================================================
-   4. BOUTONS & CIBLES TACTILES (>= 44x44 px)
-   ========================================================================== */
+/* 4. BOUTONS & CIBLES TACTILES (>= 44x44 px) */
 .btn,
 .btn-circle,
 .menu-toggle {
@@ -191,9 +212,7 @@ h2, h3 {
   border: 1px solid var(--bordure);
 }
 
-/* ==========================================================================
-   5. EN-TÊTE & NAVIGATION
-   ========================================================================== */
+/* 5. EN-TÊTE & NAVIGATION */
 .site-header {
   background-color: var(--surface-principale);
   border-bottom: 1px solid var(--bordure-separateur);
@@ -266,9 +285,7 @@ h2, h3 {
   text-decoration: underline;
 }
 
-/* ==========================================================================
-   6. SECTIONS, IMAGES EN ARCHE & CARTES ASYMÉTRIQUES
-   ========================================================================== */
+/* 6. SECTIONS, IMAGES EN ARCHE & CARTES ASYMÉTRIQUES */
 main section,
 main > .container {
   padding-block: var(--espace-lg);
@@ -436,9 +453,7 @@ main > .container {
   opacity: 0.9;
 }
 
-/* ==========================================================================
-   7. FORMULAIRES ACCESSIBLES & FIL D'ARIANE
-   ========================================================================== */
+/* 7. FORMULAIRES ACCESSIBLES & FIL D'ARIANE */
 .breadcrumb ol {
   list-style: none;
   padding: 0;
@@ -554,9 +569,7 @@ textarea {
   font-size: 0.9375rem;
 }
 
-/* ==========================================================================
-   8. SÉPARATEUR ONDULÉ & PIED DE PAGE
-   ========================================================================== */
+/*8. SÉPARATEUR ONDULÉ & PIED DE PAGE */
 .wave-separator {
   color: var(--surface-sombre);
   line-height: 0;
@@ -609,9 +622,7 @@ textarea {
   margin-top: var(--espace-md);
 }
 
-/* ==========================================================================
-   9. RESPONSIVE TABLETTE & DESKTOP (>= 768 px)
-   ========================================================================== */
+/*9. RESPONSIVE TABLETTE & DESKTOP (>= 768 px) */
 @media (min-width: 768px) {
   .menu-toggle {
     display: none;
