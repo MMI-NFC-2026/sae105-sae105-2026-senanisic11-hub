@@ -1,0 +1,673 @@
+/* Import des polices de la charte Naturel */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+/* ==========================================================================
+   1. VARIABLES EXACTES DE TA CHARTE FIGMA « NATUREL »
+   ========================================================================== */
+:root {
+  /* Surfaces */
+  --surface-principale: #f4f1e8;
+  --surface-secondaire: #e4e7d4;
+  --surface-carte: #ffffff;
+  --surface-badge: #d8e5c0;
+  --surface-sombre: #233428;
+
+  /* Textes */
+  --texte-principal: #1d2a20;
+  --texte-secondaire: #4f5b4c;
+  --texte-inverse: #f4f1e8;
+
+  /* Accents & Bordures */
+  --accent-primaire: #3b6637;
+  --accent-hover: #2b4d28;
+  --accent-validation: #a4552e;
+  --bordure: #c8ccb2;
+  --bordure-separateur: #f5ede3;
+
+  /* Typographie */
+  --font-titre: 'Fraunces', Georgia, serif;
+  --font-corps: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Rayons & Formes organiques (Défi CSS) */
+  --rayon-pilule: 999px;
+  --rayon-asymetrique: 24px 8px 24px 8px / 8px 24px 8px 24px;
+  --rayon-arche: 999px 999px 16px 16px;
+
+  /* Espacements & Conteneur */
+  --espace-xs: 0.5rem;
+  --espace-sm: 1rem;
+  --espace-md: 1.5rem;
+  --espace-lg: 2.5rem;
+  --espace-xl: 4rem;
+  --container-max: 1120px;
+}
+
+/* ==========================================================================
+   2. RESET & BASE ACCESSIBLE
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--surface-principale);
+  color: var(--texte-principal);
+  font-family: var(--font-corps);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--accent-primaire);
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent-primaire);
+  outline-offset: 3px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* ==========================================================================
+   3. HIÉRARCHIE TYPOGRAPHIQUE & BADGES
+   ========================================================================== */
+h1, h2, h3 {
+  font-family: var(--font-titre);
+  color: var(--texte-principal);
+  line-height: 1.18;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 4.5vw, 2.75rem);
+  margin-bottom: var(--espace-sm);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin-bottom: var(--espace-sm);
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--espace-xs);
+}
+
+.chapo {
+  font-size: 1.0625rem;
+  color: var(--texte-secondaire);
+  max-width: 65ch;
+  margin-bottom: var(--espace-md);
+}
+
+.badge {
+  display: inline-block;
+  background-color: var(--surface-badge);
+  color: var(--texte-principal);
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.3rem 0.9rem;
+  border-radius: var(--rayon-pilule);
+  margin-bottom: var(--espace-sm);
+}
+
+/* ==========================================================================
+   4. BOUTONS & CIBLES TACTILES (>= 44x44 px)
+   ========================================================================== */
+.btn,
+.btn-circle,
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 46px;
+  min-width: 46px;
+  padding: 0.7rem 1.5rem;
+  border-radius: var(--rayon-pilule);
+  font-family: var(--font-corps);
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-primaire);
+  color: var(--texte-inverse);
+  width: 100%;
+}
+
+.btn-primary::after {
+  content: "→";
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-hover);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--accent-primaire);
+  border-color: var(--accent-primaire);
+  width: 100%;
+}
+
+.btn-secondary:hover {
+  background-color: var(--surface-secondaire);
+}
+
+.btn-circle {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background-color: var(--surface-carte);
+  color: var(--texte-principal);
+  border: 1px solid var(--bordure);
+}
+
+/* ==========================================================================
+   5. EN-TÊTE & NAVIGATION
+   ========================================================================== */
+.site-header {
+  background-color: var(--surface-principale);
+  border-bottom: 1px solid var(--bordure-separateur);
+  padding-block: 0.65rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.logo {
+  font-family: var(--font-titre);
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--texte-principal);
+  text-decoration: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo::before {
+  content: "☀";
+  color: var(--accent-primaire);
+  font-size: 1.25rem;
+}
+
+.menu-toggle {
+  background-color: transparent;
+  border: none;
+  color: var(--texte-principal);
+  padding: 0;
+  font-size: 1.35rem;
+}
+
+.main-nav {
+  width: 100%;
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.main-nav a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 0.25rem;
+  color: var(--texte-principal);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.main-nav a[aria-current="page"] {
+  color: var(--accent-primaire);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   6. SECTIONS, IMAGES EN ARCHE & CARTES ASYMÉTRIQUES
+   ========================================================================== */
+main section,
+main > .container {
+  padding-block: var(--espace-lg);
+}
+
+.hero-media,
+.arch-media {
+  margin: var(--espace-md) auto 0;
+  max-width: 480px;
+}
+
+.hero-media img,
+.arch-media img {
+  border-radius: var(--rayon-arche);
+  width: 100%;
+  aspect-ratio: 4 / 3.4;
+  object-fit: cover;
+}
+
+.arch-media figcaption,
+.video-wrapper figcaption {
+  font-size: 0.875rem;
+  color: var(--texte-secondaire);
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.gallery-grid img,
+.access-map img,
+.video-wrapper video {
+  border-radius: var(--rayon-asymetrique);
+  width: 100%;
+  object-fit: cover;
+}
+
+.section-surface {
+  background-color: var(--surface-secondaire);
+  position: relative;
+}
+
+.section-surface::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 24px;
+  background-color: var(--surface-principale);
+  border-radius: 0 0 50% 50% / 0 0 100% 100%;
+  margin-top: calc(var(--espace-lg) * -1);
+  margin-bottom: var(--espace-md);
+}
+
+/* Grille & Cartes aux coins asymétriques */
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espace-md);
+  margin-block: var(--espace-md);
+}
+
+.card {
+  background-color: var(--surface-carte);
+  border: 1px solid var(--bordure-separateur);
+  border-radius: var(--rayon-asymetrique);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  width: 100%;
+}
+
+.card-body {
+  padding: var(--espace-md);
+}
+
+.card-body h2 a,
+.card-body h3 a {
+  text-decoration: none;
+  color: var(--texte-principal);
+}
+
+.card-body h2 a:hover,
+.card-body h3 a:hover {
+  color: var(--accent-primaire);
+  text-decoration: underline;
+}
+
+.card-body p {
+  margin: 0.25rem 0;
+  color: var(--texte-secondaire);
+  font-size: 0.9375rem;
+}
+
+.carousel-controls {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: var(--espace-md);
+}
+
+/* Étapes numérotées avec accent terracotta */
+.steps-list li::marker {
+  color: var(--accent-validation);
+  font-family: var(--font-titre);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+/* Encadré Infos pratiques */
+.info-box {
+  background-color: var(--surface-secondaire);
+  border-radius: var(--rayon-asymetrique);
+  padding: var(--espace-md);
+  margin-block: var(--espace-md);
+}
+
+.info-box h2 {
+  display: none;
+}
+
+.info-box dl {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin: 0 0 var(--espace-md);
+}
+
+.info-box dt {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--texte-secondaire);
+}
+
+.info-box dd {
+  margin: 0.15rem 0 0;
+  font-weight: 600;
+  color: var(--texte-principal);
+}
+
+/* Section citation sombre */
+.section-quote {
+  background-color: var(--surface-sombre);
+  color: var(--texte-inverse);
+}
+
+.section-quote blockquote {
+  margin: 0;
+  max-width: 60ch;
+  border-left: 4px solid var(--accent-validation);
+  padding-left: 1.25rem;
+}
+
+.section-quote p {
+  font-family: var(--font-titre);
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+
+.section-quote footer {
+  font-size: 0.9375rem;
+  opacity: 0.9;
+}
+
+/* ==========================================================================
+   7. FORMULAIRES ACCESSIBLES & FIL D'ARIANE
+   ========================================================================== */
+.breadcrumb ol {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--espace-sm);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--texte-secondaire);
+}
+
+.breadcrumb li + li::before {
+  content: "/";
+  margin-right: 0.5rem;
+}
+
+.form-group,
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: var(--espace-sm);
+}
+
+label {
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--texte-secondaire);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="search"],
+select,
+textarea {
+  min-height: 46px;
+  padding: 0.65rem 1rem;
+  border: 1.5px solid var(--bordure);
+  border-radius: 14px;
+  background-color: var(--surface-carte);
+  color: var(--texte-principal);
+  font-family: var(--font-corps);
+  font-size: 1rem;
+}
+
+.form-help {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--texte-secondaire);
+}
+
+.form-checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.form-checkbox label {
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 500;
+  color: var(--texte-principal);
+}
+
+.form-checkbox input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--accent-primaire);
+}
+
+.filters-form fieldset {
+  border: 1px solid var(--bordure-separateur);
+  border-radius: var(--rayon-asymetrique);
+  padding: var(--espace-md);
+  background-color: var(--surface-secondaire);
+}
+
+.filters-form legend {
+  font-weight: 700;
+  padding-inline: 0.5rem;
+}
+
+.search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 0.5rem var(--espace-md);
+}
+
+.partners-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.partner-card {
+  background-color: var(--surface-carte);
+  border: 1px solid var(--bordure-separateur);
+  border-radius: var(--rayon-asymetrique);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  color: var(--accent-primaire);
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+
+/* ==========================================================================
+   8. SÉPARATEUR ONDULÉ & PIED DE PAGE
+   ========================================================================== */
+.wave-separator {
+  color: var(--surface-sombre);
+  line-height: 0;
+  overflow: hidden;
+  margin-top: var(--espace-lg);
+}
+
+.wave-separator svg {
+  width: 100%;
+  height: 48px;
+}
+
+.site-footer {
+  background-color: var(--surface-sombre);
+  color: var(--texte-inverse);
+  padding-block: var(--espace-lg);
+}
+
+.footer-brand {
+  font-family: var(--font-titre);
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-top: 0;
+}
+
+.site-footer address {
+  font-style: normal;
+  margin-block: var(--espace-sm);
+  line-height: 1.8;
+}
+
+.site-footer a {
+  color: var(--texte-inverse);
+  display: inline-block;
+  min-height: 44px;
+  line-height: 44px;
+}
+
+.site-footer ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+.copyright {
+  font-size: 0.875rem;
+  opacity: 0.85;
+  margin-top: var(--espace-md);
+}
+
+/* ==========================================================================
+   9. RESPONSIVE TABLETTE & DESKTOP (>= 768 px)
+   ========================================================================== */
+@media (min-width: 768px) {
+  .menu-toggle {
+    display: none;
+  }
+
+  .main-nav {
+    width: auto;
+  }
+
+  .main-nav ul {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: auto;
+  }
+
+  .hero .container {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: var(--espace-lg);
+  }
+
+  .hero-media {
+    grid-column: 2;
+    grid-row: 1 / 5;
+    margin-top: 0;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--espace-md);
+  }
+
+  .filters-form fieldset {
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+  }
+
+  .filter-group {
+    margin-bottom: 0;
+    flex: 1;
+  }
+
+  .partners-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
