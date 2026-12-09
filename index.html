@@ -7,3 +7,161 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-current="page">
+        <!-- Insérer ici le SVG du pictogramme depuis Figma -->
+        <span>Les Pieds dans la Terre</span>
+      </a>
+
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="producteurs.html">Les producteurs</a></li>
+          <li><a href="l-amap.html">L’AMAP</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <!-- Section Accroche -->
+    <section class="hero">
+      <div class="container">
+        <p class="badge">AMAP · Seloncourt</p>
+        <h1>Vos légumes ont un visage. Et un prénom.</h1>
+        <p class="chapo">Une AMAP, c’est un engagement : vous payez votre panier à l’avance, le producteur vous garantit des produits frais, locaux et de saison. Chaque jeudi, on se retrouve pour la distribution.</p>
+        <a href="producteurs.html" class="btn btn-primary">Découvrir les producteurs</a>
+        <figure class="hero-media">
+          <img src="assets/img/accroche.webp" alt="Un panier de légumes de saison sur une table en bois" width="800" height="600">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section Nos producteurs -->
+    <section class="section-surface">
+      <div class="container">
+        <h2>Nos producteurs</h2>
+        <p>Six fermes, toutes à moins de 20 km de Seloncourt. Vous choisissez les contrats qui vous conviennent.</p>
+
+        <div class="carousel-wrapper">
+          <div class="cards-grid">
+            <article class="card">
+              <img src="assets/img/item-1-la-ferme-du-grand-jardin.webp" alt="Des rangs de légumes sous une serre" width="600" height="400">
+              <div class="card-body">
+                <span class="badge">Légumes</span>
+                <h3><a href="ferme-du-grand-jardin.html">La Ferme du Grand Jardin</a></h3>
+                <p>Bavans · 10 km</p>
+                <p>Agriculture biologique</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="assets/img/item-2-le-verger-des-cotes.webp" alt="Des pommes sur une branche" width="600" height="400">
+              <div class="card-body">
+                <span class="badge">Fruits</span>
+                <h3><a href="verger-des-cotes.html">Le Verger des Côtes</a></h3>
+                <p>Hérimoncourt · 4 km</p>
+                <p>Agriculture biologique</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="assets/img/item-3-les-poules-de-melanie.webp" alt="Des poules dans un pré" width="600" height="400">
+              <div class="card-body">
+                <span class="badge">Œufs</span>
+                <h3>Les Poules de Mélanie</h3>
+                <p>Abbévillers · 8 km</p>
+                <p>Plein air, sans label</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="carousel-controls">
+            <button type="button" class="btn-circle" aria-label="Producteur précédent">←</button>
+            <button type="button" class="btn-circle" aria-label="Producteur suivant">→</button>
+          </div>
+        </div>
+
+        <a href="producteurs.html" class="btn btn-secondary">Les 6 producteurs</a>
+      </div>
+    </section>
+
+    <!-- Section Fonctionnement -->
+    <section class="section-steps">
+      <div class="container">
+        <h2>L’AMAP, comment ça marche ?</h2>
+        <ol class="steps-list">
+          <li>
+            <h3>Vous choisissez vos contrats</h3>
+            <p>Légumes, fruits, œufs, pain : un contrat par producteur, pour six mois.</p>
+          </li>
+          <li>
+            <h3>Vous payez à l’avance</h3>
+            <p>En un ou plusieurs chèques, encaissés chaque mois. Le producteur peut planter sereinement.</p>
+          </li>
+          <li>
+            <h3>Vous venez le jeudi</h3>
+            <p>De 18 h à 19 h 30, sous le préau. Vous repartez avec votre panier, et souvent une recette.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Section Témoignage -->
+    <section class="section-quote">
+      <div class="container">
+        <blockquote>
+          <p>« Depuis l’AMAP, je mange des panais, des topinambours et du chou kale. Il y a deux ans, je ne savais même pas que ça existait. »</p>
+          <footer>— Julien, adhérent depuis 2024</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Section Appel final -->
+    <section class="section-cta">
+      <div class="container">
+        <h2>Rejoindre l’AMAP</h2>
+        <p>Les contrats de printemps démarrent en avril. Il reste des places pour le panier de légumes et le contrat d’œufs. Adhésion à l’association : 10 € par an.</p>
+        <a href="contact.html" class="btn btn-primary">Demander un contrat</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Séparateur ondulé décoratif -->
+  <div class="wave-separator" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="currentColor"></path>
+    </svg>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-brand">Les Pieds dans la Terre</p>
+      <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
+      <address>
+        préau de l’école des Cerisiers, 5 rue des Griottiers, 25230 Seloncourt<br>
+        distribution chaque jeudi, 18 h – 19 h 30<br>
+        <a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a><br>
+        <a href="tel:+33353010066">03 53 01 00 66</a>
+      </address>
+
+      <nav aria-label="Navigation pied de page">
+        <ul>
+          <li><a href="producteurs.html">Les producteurs</a></li>
+          <li><a href="l-amap.html">L’AMAP</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+
+      <p class="copyright">© 2027 Les Pieds dans la Terre — association loi 1901</p>
+    </div>
+  </footer>
+
+</body>
+</html>
