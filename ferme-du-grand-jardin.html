@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Ferme du Grand Jardin — Les Pieds dans la Terre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span>Les Pieds dans la Terre</span>
+      </a>
+
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="producteurs.html">Les producteurs</a></li>
+          <li><a href="l-amap.html">L’AMAP</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="producteurs.html">Les producteurs</a></li>
+          <li aria-current="page">La Ferme du Grand Jardin</li>
+        </ol>
+      </nav>
+
+      <span class="badge">Légumes</span>
+      <h1>La Ferme du Grand Jardin</h1>
+      <p class="chapo">Sur trois hectares à Bavans, Amandine et Karim cultivent une quarantaine de légumes au fil de l’année, en agriculture biologique. Ils livrent l’AMAP depuis sa création.</p>
+
+      <figure class="arch-media">
+        <img src="assets/medias/item-1-la-ferme-du-grand-jardin.webp" alt="Des rangs de légumes sous une serre" width="900" height="600">
+        <figcaption>Les serres de la ferme, en plein mois de janvier.</figcaption>
+      </figure>
+
+      <aside class="info-box">
+        <h2>Infos pratiques</h2>
+        <dl>
+          <dt>Produits</dt>
+          <dd>légumes de saison, une quarantaine de variétés</dd>
+          <dt>Distance</dt>
+          <dd>10 km de Seloncourt</dd>
+          <dt>Livraison</dt>
+          <dd>chaque jeudi, toute l’année</dd>
+          <dt>Label</dt>
+          <dd>agriculture biologique</dd>
+          <dt>Panier</dt>
+          <dd>18 € la semaine, 25 € le grand panier</dd>
+        </dl>
+        <a href="contact.html" class="btn btn-primary">Demander un contrat</a>
+      </aside>
+
+      <section>
+        <h2>Au fil des saisons</h2>
+        <ul>
+          <li><strong>Hiver :</strong> poireaux, choux, courges, carottes et panais</li>
+          <li><strong>Printemps :</strong> salades, radis, épinards, premières fèves</li>
+          <li><strong>Été :</strong> tomates, courgettes, haricots, poivrons</li>
+          <li><strong>Automne :</strong> potimarrons, céleris, betteraves, pommes de terre</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Visiter la ferme</h2>
+        <p>Une journée portes ouvertes par saison, et un chantier participatif chaque printemps pour planter les tomates. Les enfants sont les bienvenus.</p>
+      </section>
+
+      <section>
+        <h2>En images</h2>
+        <div class="gallery-grid">
+          <img src="assets/medias/fiche-1-galerie-1.webp" alt="Des mains qui récoltent des carottes" width="900" height="600">
+          <img src="assets/medias/fiche-1-galerie-2.webp" alt="Un panier de légumes à la distribution" width="900" height="600">
+        </div>
+      </section>
+
+      <section>
+        <h2>Un autre producteur ?</h2>
+        <article class="card">
+          <img src="assets/medias/item-2-le-verger-des-cotes.webp" alt="Des pommes sur une branche" width="900" height="600">
+          <div class="card-body">
+            <span class="badge">Fruits</span>
+            <h3><a href="verger-des-cotes.html">Le Verger des Côtes</a></h3>
+            <p>Hérimoncourt · 4 km</p>
+            <p>Agriculture biologique</p>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <div class="wave-separator" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="currentColor"></path>
+    </svg>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-brand">Les Pieds dans la Terre</p>
+      <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
+      <address>
+        préau de l’école des Cerisiers, 5 rue des Griottiers, 25230 Seloncourt<br>
+        distribution chaque jeudi, 18 h – 19 h 30<br>
+        Courriel : <a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a><br>
+        Téléphone : <a href="tel:+33353010066">03 53 01 00 66</a>
+      </address>
+
+      <nav aria-label="Navigation pied de page">
+        <ul>
+          <li><a href="producteurs.html">Les producteurs</a></li>
+          <li><a href="l-amap.html">L’AMAP</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+
+      <p class="copyright">© 2027 Les Pieds dans la Terre — association loi 1901</p>
+    </div>
+  </footer>
+
+</body>
+</html>
