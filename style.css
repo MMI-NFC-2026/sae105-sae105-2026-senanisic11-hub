@@ -231,7 +231,7 @@ h2, h3 {
 }
 
 .logo {
-  font-family: var(--font-titre);
+  font-family: var(--font-titre-principal);
   font-weight: 700;
   font-size: 1.125rem;
   color: var(--texte-principal);
@@ -391,7 +391,7 @@ main > .container {
 /* Étapes numérotées avec accent terracotta */
 .steps-list li::marker {
   color: var(--accent-validation);
-  font-family: var(--font-titre);
+  font-family: var(--font-titre-principal);
   font-weight: 700;
   font-size: 1.25rem;
 }
@@ -443,7 +443,7 @@ main > .container {
 }
 
 .section-quote p {
-  font-family: var(--font-titre);
+  font-family: var(--font-titre-principal);
   font-size: 1.35rem;
   line-height: 1.4;
 }
@@ -589,7 +589,7 @@ textarea {
 }
 
 .footer-brand {
-  font-family: var(--font-titre);
+  font-family: var(--font-titre-principal);
   font-size: 1.35rem;
   font-weight: 700;
   margin-top: 0;
