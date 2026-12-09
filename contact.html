@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact et adhésion — Les Pieds dans la Terre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span>Les Pieds dans la Terre</span>
+      </a>
+
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="producteurs.html">Les producteurs</a></li>
+          <li><a href="l-amap.html">L’AMAP</a></li>
+          <li><a href="contact.html" aria-current="page">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li aria-current="page">Contact et adhésion</li>
+        </ol>
+      </nav>
+
+      <h1>Contact et adhésion</h1>
+      <p class="chapo">Une question sur un contrat, une envie de visiter une ferme, de rejoindre l’équipe ? Écrivez-nous, ou passez un jeudi à la distribution.</p>
+
+      <form class="contact-form" action="contact.html" method="post">
+        <div class="form-group">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" autocomplete="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="courriel">Courriel</label>
+          <input type="email" id="courriel" name="courriel" autocomplete="email" aria-describedby="courriel-aide" required>
+          <p id="courriel-aide" class="form-help">Pour vous répondre — jamais transmis.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="telephone">Téléphone (facultatif)</label>
+          <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+        </div>
+
+        <div class="form-group">
+          <label for="objet">Objet</label>
+          <select id="objet" name="objet" required>
+            <option value="contrat">Demander un contrat</option>
+            <option value="adhesion">Adhésion</option>
+            <option value="visite">Visiter une ferme</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <div class="form-group form-checkbox">
+          <input type="checkbox" id="rgpd" name="rgpd" required>
+          <label for="rgpd">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+      </form>
+
+      <section class="find-us">
+        <h2>Nous trouver</h2>
+        <address>
+          préau de l’école des Cerisiers, 5 rue des Griottiers, 25230 Seloncourt<br>
+          distribution chaque jeudi, 18 h – 19 h 30<br>
+          <a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a><br>
+          <a href="tel:+33353010066">03 53 01 00 66</a>
+        </address>
+
+        <figure class="access-map">
+          <img src="assets/medias/plan-acces.webp" alt="Plan d’accès au préau de l’école des Cerisiers, 5 rue des Griottiers à Seloncourt" width="900" height="500">
+        </figure>
+      </section>
+    </div>
+  </main>
+
+  <div class="wave-separator" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="currentColor"></path>
+    </svg>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-brand">Les Pieds dans la Terre</p>
+      <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
+      <address>
+        préau de l’école des Cerisiers, 5 rue des Griottiers, 25230 Seloncourt<br>
+        distribution chaque jeudi, 18 h – 19 h 30<br>
+        Courriel : <a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a><br>
+        Téléphone : <a href="tel:+33353010066">03 53 01 00 66</a>
+      </address>
+
+      <nav aria-label="Navigation pied de page">
+        <ul>
+          <li><a href="producteurs.html">Les producteurs</a></li>
+          <li><a href="l-amap.html">L’AMAP</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+
+      <p class="copyright">© 2027 Les Pieds dans la Terre — association loi 1901</p>
+    </div>
+  </footer>
+
+</body>
+</html>
