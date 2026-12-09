@@ -242,11 +242,7 @@ h2, h3 {
   gap: 0.5rem;
 }
 
-.logo::before {
-  content: "☀";
-  color: var(--accent-primaire);
-  font-size: 1.25rem;
-}
+.logo img { width: 28px; height: 28px; flex-shrink: 0; }
 
 .menu-toggle {
   background-color: transparent;
