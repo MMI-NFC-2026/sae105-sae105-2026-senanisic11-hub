@@ -1,7 +1,7 @@
 /* POLICES LOCALES (.woff2) */
 @font-face {
   font-family: 'Nunito';
-  src: url('assets/fonts/nunito-bold.woff2') format('woff2');
+  src: url('assets/fonts/nunito-bold.woff2?v=2') format('woff2');
   font-weight: 800;
   font-style: normal;
   font-display: swap;
@@ -9,7 +9,7 @@
 
 @font-face {
   font-family: 'Nunito Sans';
-  src: url('assets/fonts/nunito-sans-bold.woff2') format('woff2');
+  src: url('assets/fonts/nunito-sans-bold.woff2?v=2') format('woff2');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -17,7 +17,7 @@
 
 @font-face {
   font-family: 'Inter';
-  src: url('assets/fonts/inter-regular.woff2') format('woff2');
+  src: url('assets/fonts/inter-regular.woff2?v=2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: 'Inter';
-  src: url('assets/fonts/inter-semibold.woff2') format('woff2');
+  src: url('assets/fonts/inter-semibold.woff2?v=2') format('woff2');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
