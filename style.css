@@ -1,5 +1,5 @@
 /* Import des polices de la charte Naturel */
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
 /* ==========================================================================
    1. VARIABLES EXACTES DE TA CHARTE FIGMA « NATUREL »
@@ -25,7 +25,7 @@
   --bordure-separateur: #f5ede3;
 
   /* Typographie */
-  --font-titre: 'Fraunces', Georgia, serif;
+  --font-titre: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-corps: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 
   /* Rayons & Formes organiques (Défi CSS) */
