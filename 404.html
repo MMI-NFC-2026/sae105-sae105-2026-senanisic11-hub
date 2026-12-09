@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page introuvable (404) — Les Pieds dans la Terre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span>Les Pieds dans la Terre</span>
+      </a>
+
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="producteurs.html">Les producteurs</a></li>
+          <li><a href="l-amap.html">L’AMAP</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="error-section">
+      <div class="container">
+        <p class="badge">ERREUR 404</p>
+        <h1>Oups, ce panier est vide.</h1>
+        <p class="chapo">La page que vous cherchez a été déplacée ou n’existe plus. Essayez une recherche ou retournez voir nos producteurs.</p>
+
+        <form class="search-form" role="search" action="producteurs.html" method="get">
+          <label for="recherche-404">Rechercher sur le site</label>
+          <div class="search-bar">
+            <input type="search" id="recherche-404" name="q" placeholder="Rechercher un légume, une ferme…" required>
+            <button type="submit" class="btn btn-primary">Rechercher</button>
+          </div>
+        </form>
+
+        <a href="index.html" class="btn btn-secondary">Retour à l’accueil</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="wave-separator" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="currentColor"></path>
+    </svg>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-brand">Les Pieds dans la Terre</p>
+      <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
+      <address>
+        préau de l’école des Cerisiers, 5 rue des Griottiers, 25230 Seloncourt<br>
+        distribution chaque jeudi, 18 h – 19 h 30<br>
+        Courriel : <a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a><br>
+        Téléphone : <a href="tel:+33353010066">03 53 01 00 66</a>
+      </address>
+
+      <nav aria-label="Navigation pied de page">
+        <ul>
+          <li><a href="producteurs.html">Les producteurs</a></li>
+          <li><a href="l-amap.html">L’AMAP</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+
+      <p class="copyright">© 2027 Les Pieds dans la Terre — association loi 1901</p>
+    </div>
+  </footer>
+
+</body>
+</html>
