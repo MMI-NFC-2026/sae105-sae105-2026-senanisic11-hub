@@ -649,6 +649,12 @@ textarea {
     gap: var(--espace-lg);
   }
 
+  .hero .badge,
+  .hero .btn-primary {
+    justify-self: start;
+    width: auto;
+  }
+
   .hero-media {
     grid-column: 2;
     grid-row: 1 / 5;
