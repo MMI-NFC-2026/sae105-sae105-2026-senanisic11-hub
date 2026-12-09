@@ -640,6 +640,9 @@ textarea {
 
   .main-nav {
     width: auto;
+    max-height: none;
+    opacity: 1;
+    overflow: visible;
   }
 
   .main-nav ul {
