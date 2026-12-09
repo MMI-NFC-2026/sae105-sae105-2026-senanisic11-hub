@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos producteurs — Les Pieds dans la Terre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span>Les Pieds dans la Terre</span>
+      </a>
+
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="producteurs.html" aria-current="page">Les producteurs</a></li>
+          <li><a href="l-amap.html">L’AMAP</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li aria-current="page">Les producteurs</li>
+        </ol>
+      </nav>
+
+      <h1>Nos producteurs</h1>
+      <p class="chapo">Chaque ferme est visitée par l’association avant la signature des contrats. Les prix sont fixés ensemble, producteurs et adhérents, une fois par an.</p>
+
+      <form class="filters-form" action="producteurs.html" method="get">
+        <fieldset>
+          <legend>Filtrer les producteurs</legend>
+
+          <div class="filter-group">
+            <label for="filtre-produit">Produit</label>
+            <select id="filtre-produit" name="produit">
+              <option value="tous">Tous</option>
+              <option value="legumes">Légumes</option>
+              <option value="fruits">Fruits</option>
+              <option value="oeufs">Œufs</option>
+              <option value="pain">Pain</option>
+              <option value="fromage">Fromage</option>
+              <option value="miel">Miel</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filtre-label">Label</label>
+            <select id="filtre-label" name="label">
+              <option value="tous">Tous</option>
+              <option value="bio">Agriculture biologique</option>
+              <option value="nature-progres">Nature &amp; Progrès</option>
+              <option value="sans-label">Sans label</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Filtrer</button>
+        </fieldset>
+      </form>
+
+      <p class="counter" aria-live="polite">6 producteurs partenaires</p>
+
+      <div class="cards-grid">
+        <article class="card">
+          <img src="assets/medias/item-1-la-ferme-du-grand-jardin.webp" alt="Des rangs de légumes sous une serre" width="900" height="600">
+          <div class="card-body">
+            <span class="badge">Légumes</span>
+            <h2><a href="ferme-du-grand-jardin.html">La Ferme du Grand Jardin</a></h2>
+            <p>Bavans · 10 km</p>
+            <p>Agriculture biologique</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/medias/item-2-le-verger-des-cotes.webp" alt="Des pommes sur une branche" width="900" height="600">
+          <div class="card-body">
+            <span class="badge">Fruits</span>
+            <h2><a href="verger-des-cotes.html">Le Verger des Côtes</a></h2>
+            <p>Hérimoncourt · 4 km</p>
+            <p>Agriculture biologique</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/medias/item-3-les-poules-de-melanie.webp" alt="Des poules dans un pré" width="900" height="600">
+          <div class="card-body">
+            <span class="badge">Œufs</span>
+            <h2>Les Poules de Mélanie</h2>
+            <p>Abbévillers · 8 km</p>
+            <p>Plein air, sans label</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/medias/item-4-le-fournil-de-joseph.webp" alt="Des pains de campagne sur une planche" width="900" height="600">
+          <div class="card-body">
+            <span class="badge">Pain</span>
+            <h2>Le Fournil de Joseph</h2>
+            <p>Seloncourt · 1 km</p>
+            <p>Farines biologiques</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/medias/item-5-la-fromagerie-des-pres-hauts.webp" alt="Des meules de fromage en cave" width="900" height="600">
+          <div class="card-body">
+            <span class="badge">Fromage</span>
+            <h2>La Fromagerie des Prés-Hauts</h2>
+            <p>Blamont · 12 km</p>
+            <p>Lait cru, sans label</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/medias/item-6-le-rucher-du-lomont.webp" alt="Des pots de miel et un cadre de ruche" width="900" height="600">
+          <div class="card-body">
+            <span class="badge">Miel</span>
+            <h2>Le Rucher du Lomont</h2>
+            <p>Pont-de-Roide · 15 km</p>
+            <p>Nature &amp; Progrès</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <div class="wave-separator" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="currentColor"></path>
+    </svg>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-brand">Les Pieds dans la Terre</p>
+      <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
+      <address>
+        préau de l’école des Cerisiers, 5 rue des Griottiers, 25230 Seloncourt<br>
+        distribution chaque jeudi, 18 h – 19 h 30<br>
+        Courriel : <a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a><br>
+        Téléphone : <a href="tel:+33353010066">03 53 01 00 66</a>
+      </address>
+
+      <nav aria-label="Navigation pied de page">
+        <ul>
+          <li><a href="producteurs.html">Les producteurs</a></li>
+          <li><a href="l-amap.html">L’AMAP</a></li>
+          <li><a href="contact.html">Contact et adhésion</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+
+      <p class="copyright">© 2027 Les Pieds dans la Terre — association loi 1901</p>
+    </div>
+  </footer>
+
+</body>
+</html>
