@@ -84,6 +84,9 @@ html {
 }
 
 body {
+  body.no-scroll {
+  overflow: hidden;
+}
   margin: 0;
   background-color: var(--surface-principale);
   color: var(--texte-principal);
