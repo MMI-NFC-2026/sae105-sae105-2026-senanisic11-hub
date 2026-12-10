@@ -632,6 +632,30 @@ textarea {
   margin-top: var(--espace-md);
 }
 
+.carousel-wrapper .cards-grid {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  gap: var(--espace-md);
+  scrollbar-width: none;
+}
+
+.carousel-wrapper .cards-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-wrapper .card {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+@media (min-width: 768px) {
+  .carousel-wrapper .card {
+    flex: 0 0 calc((100% - 2 * var(--espace-md)) / 3);
+  }
+}
+
 /*9. RESPONSIVE TABLETTE & DESKTOP (>= 768 px) */
 @media (min-width: 768px) {
   .menu-toggle {
