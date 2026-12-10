@@ -656,6 +656,51 @@ textarea {
   }
 }
 
+.section-tarifs {
+  margin-block: var(--espace-lg, 2.5rem);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-block: var(--espace-md, 1.5rem);
+  border-radius: 16px;
+  border: 1px solid rgba(30, 46, 33, 0.15);
+  background-color: #ffffff;
+}
+
+.contracts-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.contracts-table th,
+.contracts-table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgba(30, 46, 33, 0.1);
+}
+
+.contracts-table thead {
+  background-color: #eef2e6;
+  font-weight: 700;
+}
+
+.contracts-table .num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.contracts-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.payment-note {
+  font-style: italic;
+  opacity: 0.85;
+  margin-top: var(--espace-sm, 0.75rem);
+}
+
 /*9. RESPONSIVE TABLETTE & DESKTOP (>= 768 px) */
 @media (min-width: 768px) {
   .menu-toggle {
