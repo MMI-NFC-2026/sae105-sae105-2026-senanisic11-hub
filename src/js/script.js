@@ -44,57 +44,26 @@ if (menuToggle && mainNav) {
    Page où l'on voit cette interaction : https://ton-domaine.fr/index.html
    (section « Nos producteurs »)
    ========================================================================== */
-const carouselGrid = document.querySelector('.cards-grid');
+const carousel = document.querySelector('.cards-grid');
 const carouselButtons = document.querySelectorAll('.carousel-controls .btn-circle');
 
-if (carouselGrid && carouselButtons.length >= 2) {
-  const prevBtn = carouselButtons[0];
-  const nextBtn = carouselButtons[1];
-  const cards = Array.from(carouselGrid.querySelectorAll('.card'));
-  let currentIndex = 0;
+if (carousel && carouselButtons.length >= 2) {
+  const prevButton = carouselButtons[0];
+  const nextButton = carouselButtons[1];
+  const premierItem = document.querySelector('.cards-grid .card');
 
-  // Détermine combien de cartes afficher selon la largeur d'écran (1 sur mobile, 3 sur desktop)
-  function getVisibleCount() {
-    return window.innerWidth >= 768 ? 3 : 1;
-  }
-
-  // Met à jour les cartes visibles et l'état des boutons Précédent / Suivant
-  function updateCarousel() {
-    const visibleCount = getVisibleCount();
-    const maxIndex = Math.max(0, cards.length - visibleCount);
-
-    if (currentIndex > maxIndex) {
-      currentIndex = maxIndex;
-    }
-
-    cards.forEach((card, index) => {
-      const isVisible = index >= currentIndex && index < currentIndex + visibleCount;
-      card.style.display = isVisible ? 'flex' : 'none';
-    });
-
-    prevBtn.disabled = currentIndex === 0;
-    nextBtn.disabled = currentIndex >= maxIndex;
-  }
-
-  prevBtn.addEventListener('click', () => {
-    if (currentIndex > 0) {
-      currentIndex -= 1;
-      updateCarousel();
-    }
+  // Défilement au clic sur le bouton précédent
+  prevButton.addEventListener('click', () => {
+    const scrollAmount = premierItem ? premierItem.clientWidth : 260;
+    carousel.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
   });
 
-  nextBtn.addEventListener('click', () => {
-    const maxIndex = Math.max(0, cards.length - getVisibleCount());
-    if (currentIndex < maxIndex) {
-      currentIndex += 1;
-      updateCarousel();
-    }
+  // Défilement au clic sur le bouton suivant
+  nextButton.addEventListener('click', () => {
+    const scrollAmount = premierItem ? premierItem.clientWidth : 260;
+    carousel.scrollBy({ left: +scrollAmount, behavior: 'smooth' });
   });
-
-  window.addEventListener('resize', updateCarousel);
-  updateCarousel();
 }
-
 
 /* ==========================================================================
    3. FILTRAGE & RECHERCHE EN DIRECT DES PRODUCTEURS (INTERACTION CLIENT)
