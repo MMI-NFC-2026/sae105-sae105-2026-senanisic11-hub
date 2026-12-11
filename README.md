@@ -16,4 +16,5 @@
 - **URL du site avec nom de domaine** : [https://les-pieds-dans-la-terre.nisic.fr](https://les-pieds-dans-la-terre.nisic.fr)
 - **URL Figma** : https://www.figma.com/design/2DtWwwYFTP1NRXY8t4XPTI
 
-Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
+Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne. 
+
