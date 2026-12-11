@@ -105,3 +105,102 @@ if (filtersForm && producerCards.length > 0) {
     categorySelect.addEventListener('change', filterProducers);
   }
 }
+
+/* ==========================================================================
+   4. VISIONNEUSE D'IMAGES EN GRAND (LIGHTBOX)
+   Pages où l'on voit cette interaction :
+   - https://ton-domaine.fr/ferme-du-grand-jardin.html
+   - https://ton-domaine.fr/verger-des-cotes.html
+   ========================================================================== */
+const ficheImages = document.querySelectorAll('.arch-media img, .gallery-grid img');
+
+if (ficheImages.length > 0) {
+  let currentPhotoIndex = 0;
+
+  // Création de la modale de visionneuse dans le DOM
+  const lightbox = document.createElement('div');
+  lightbox.className = 'lightbox';
+  lightbox.setAttribute('role', 'dialog');
+  lightbox.setAttribute('aria-modal', 'true');
+  lightbox.setAttribute('aria-label', 'Image agrandie');
+  lightbox.hidden = true;
+
+  lightbox.innerHTML = `
+    <div class="lightbox-content">
+      <button type="button" class="btn-circle lightbox-close" aria-label="Fermer l’image">✕</button>
+      <div class="lightbox-stage">
+        <button type="button" class="btn-circle lightbox-prev" aria-label="Photo précédente">←</button>
+        <figure class="lightbox-figure">
+          <img src="" alt="">
+          <figcaption class="lightbox-caption"></figcaption>
+        </figure>
+        <button type="button" class="btn-circle lightbox-next" aria-label="Photo suivante">→</button>
+      </div>
+    </div>
+  `;
+
+  document.body.appendChild(lightbox);
+
+  const lightboxImg = lightbox.querySelector('.lightbox-figure img');
+  const lightboxCaption = lightbox.querySelector('.lightbox-caption');
+  const closeBtn = lightbox.querySelector('.lightbox-close');
+  const prevBtn = lightbox.querySelector('.lightbox-prev');
+  const nextBtn = lightbox.querySelector('.lightbox-next');
+
+  // Fonction pour afficher la photo à l'index demandé
+  const showPhoto = (index) => {
+    currentPhotoIndex = (index + ficheImages.length) % ficheImages.length;
+    const targetImg = ficheImages[currentPhotoIndex];
+
+    lightboxImg.src = targetImg.src;
+    lightboxImg.alt = targetImg.alt;
+
+    // Récupère la légende <figcaption> si l'image est dans un <figure>
+    const figure = targetImg.closest('figure');
+    const figcaption = figure ? figure.querySelector('figcaption') : null;
+
+    if (figcaption && figcaption.textContent.trim() !== '') {
+      lightboxCaption.textContent = figcaption.textContent;
+      lightboxCaption.hidden = false;
+    } else {
+      lightboxCaption.textContent = '';
+      lightboxCaption.hidden = true;
+    }
+  };
+
+  // Ouverture au clic sur une photo de la fiche
+  ficheImages.forEach((img, index) => {
+    img.style.cursor = 'zoom-in';
+    img.addEventListener('click', () => {
+      showPhoto(index);
+      lightbox.hidden = false;
+      document.body.style.overflow = 'hidden'; // Bloque le scroll de la page derrière
+      closeBtn.focus();
+    });
+  });
+
+  // Fermeture et retour au même endroit de la fiche
+  const closeLightbox = () => {
+    lightbox.hidden = true;
+    document.body.style.overflow = '';
+    ficheImages[currentPhotoIndex].focus?.();
+  };
+
+  closeBtn.addEventListener('click', closeLightbox);
+  prevBtn.addEventListener('click', () => showPhoto(currentPhotoIndex - 1));
+  nextBtn.addEventListener('click', () => showPhoto(currentPhotoIndex + 1));
+
+  // Fermeture au clic sur le fond sombre ou avec la touche Échap + flèches clavier
+  lightbox.addEventListener('click', (event) => {
+    if (event.target === lightbox || event.target.classList.contains('lightbox-content')) {
+      closeLightbox();
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (lightbox.hidden) return;
+    if (event.key === 'Escape') closeLightbox();
+    if (event.key === 'ArrowLeft') showPhoto(currentPhotoIndex - 1);
+    if (event.key === 'ArrowRight') showPhoto(currentPhotoIndex + 1);
+  });
+}
